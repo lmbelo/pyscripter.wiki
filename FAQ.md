@@ -23,7 +23,7 @@ Here is how you can debug [Django](http://www.djangoproject.com/) applications w
 
 To stop debugging, right-click on the interpreter window and select "Reinitialize Interpreter", then go to the browser and reload the document.
 
-[Back to Top](#Frequently-Asked-Questions)
+[Back to Top](#frequently-asked-questions)
 
 ### How do I use PyScripter with Portable (Movable) Python? ###
 
