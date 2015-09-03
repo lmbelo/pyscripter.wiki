@@ -1,3 +1,3 @@
-![screenshot1.png](images/screenshot1.png)
+![screenshot1](images/screenshot1.png)
 
-&lt;wiki:gadget url="http://pyscripter.googlecode.com/svn/wiki/files/adsense3.xml" border="0" width="468" height="60" /&gt;
+wiki:gadget url="http://pyscripter.googlecode.com/svn/wiki/files/adsense3.xml" border="0" width="468" height="60" /&gt;
