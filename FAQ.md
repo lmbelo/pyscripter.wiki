@@ -9,7 +9,7 @@
 
 PyScripter supports Python versions 2.4-2.7, 3.0-3.4.
 
-[Back to Top](FAQ#frequently-asked-questions)
+[Back to Top](#frequently-asked-questions)
 
 ### How can I debug Django applications? ###
 
@@ -24,7 +24,7 @@ Here is how you can debug [Django](http://www.djangoproject.com/) applications w
 
 To stop debugging, right-click on the interpreter window and select "Reinitialize Interpreter", then go to the browser and reload the document.
 
-[Back to Top](FAQ#frequently-asked-questions)
+[Back to Top](#frequently-asked-questions)
 
 <a name="Portable"></a>
 ### How do I use PyScripter with Portable (Movable) Python?
@@ -76,7 +76,7 @@ It also allows you to start afresh by reinitializing the Python engine.
 When you run GUI scripts such wxPython, Tkinter etc. it is necessary to use the remote Python engine and reinitialize the engine before each run.  This last step
 is done automatically by default.
 
-[Back to Top](FAQ#frequently-asked-questions)
+[Back to Top](#frequently-asked-questions)
 
 ### How do I use the remote interpreter/debugger? ###
 
