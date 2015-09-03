@@ -18,6 +18,4 @@ is for the fun of it!  The long answer relates to the ambition to create a Pytho
 ## Donations ##
 If you find PyScripter useful and make regular use, please consider making a donation. This will support further development of this project.
 
-[![](images/donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=pyscripter@gmail.com&currency_code=EUR)
-
-&lt;wiki:gadget url="files/adsense3.xml" border="0" width="468" height="60 caja= 1" /&gt;
+[![](images/donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=pyscripter@gmail.com&currency_code=EUR)&lt;wiki:gadget url="files/adsense3.xml" border="0" width="468" height="60 caja= 1" /&gt;
