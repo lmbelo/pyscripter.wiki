@@ -2,12 +2,12 @@
 
 ---
 
-  * [Overview](PyScripter.md)<br>
+  * [Overview](PyScripter)<br>
 <ul><li><a href='Features'>Features</a><br>
-</li><li><a href='Screenshots.md'>Screen shots</a><br>
-</li><li><a href='History.md'>History</a><br>
-</li><li><a href='FAQ.md'>FAQ</a>
+</li><li><a href='Screenshots'>Screen shots</a><br>
+</li><li><a href='History'>History</a><br>
+</li><li><a href='FAQ'>FAQ</a>
 </li><li><hr />
-</li><li><a href='RemoteEngines.md'>Remote Python Engines</a>
-</li><li><a href='Customization.md'>Customization</a>
-</li><li><a href='Localization.md'>Localization</a>
+</li><li><a href='RemoteEngines'>Remote Python Engines</a>
+</li><li><a href='Customization'>Customization</a>
+</li><li><a href='Localization'>Localization</a>
