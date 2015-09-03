@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions
 
-[How do I use PyScripter with Portable (Movable) Python?][FAQ#How-do-I-use-PyScripter-with-Portable-(Movable)-Python?]
+[How do I use PyScripter with Portable (Movable) Python?][FAQ#portable]
 
 ### Which Python versions are supported? ###
 
@@ -10,7 +10,7 @@ PyScripter supports Python versions 2.4-2.7, 3.0-3.4.
 
 [Back to Top](FAQ#frequently-asked-questions)
 
-### How can I debug Django applications? ###
+### How can I debug Django applications? ###<a name="Django"></a>
 
 Here is how you can debug [Django](http://www.djangoproject.com/) applications with PyScripter in six simple steps:
 
@@ -25,7 +25,7 @@ To stop debugging, right-click on the interpreter window and select "Reinitializ
 
 [Back to Top](FAQ#frequently-asked-questions)
 
-### How do I use PyScripter with Portable (Movable) Python? ###
+### How do I use PyScripter with Portable (Movable) Python? ###<a name="Portable"></a>
 
 You can very easily setup PyScripter so that it can work with unregistered versions of Python such as for example [Portable Python](http://www.portablepython.com/) and [Movable Python](http://www.voidspace.org.uk/python/movpy/) which are typically residing in a USB stick or a portable hard disk.
 
