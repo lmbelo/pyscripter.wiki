@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions
 
-[How do I use PyScripter with Portable (Movable) Python?][FAQ#How-do-I-use-PyScripter-with-Portable-(Movable)-ython?]
+[How do I use PyScripter with Portable (Movable) Python?][FAQ#How-do-I-use-PyScripter-with-Portable-(Movable)-Python?]
 
 ### Which Python versions are supported? ###
 
@@ -23,7 +23,7 @@ Here is how you can debug [Django](http://www.djangoproject.com/) applications w
 
 To stop debugging, right-click on the interpreter window and select "Reinitialize Interpreter", then go to the browser and reload the document.
 
-[Back to Top](#frequently-asked-questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### How do I use PyScripter with Portable (Movable) Python? ###
 
@@ -63,7 +63,7 @@ SET WINPYVER=2.7.9.3
 PyScripter.exe --PYTHON27 --PYTHONDLLPATH "C:\WinPython\python-2.7.9.amd64" %1 %2 %3 %4 %5
 ```
 
-[Back to Top](frequently-asked-questionss)
+[Back to Top](frequently-asked-questions)
 
 ### When should I use the remote interpreter/debugger? ###
 
