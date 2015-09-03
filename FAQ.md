@@ -89,13 +89,13 @@ is done automatically by default.
 
 ### How do I use the remote interpreter/debugger? ###
 
-See [Remote Python Engines](RemoteEngines.md)
+See [Remote Python Engines](RemoteEngines)
 
 [Back to Top](FAQ#frequently-asked-questions)
 
 ### How do I use Matplotlib with PyScripter? ###
 
-To work with [matplotlib](http://matplotlib.sourceforge.net/) within PyScripter you should use the [Remote Python Engines](RemoteEngines.md).
+To work with [matplotlib](http://matplotlib.sourceforge.net/) within PyScripter you should use the [Remote Python Engines](RemoteEngines).
 
 You can also run matplotlib in interactive mode. Here is how:
 
