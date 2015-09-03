@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions
 
-[How do I use PyScripter with Portable (Movable) Python?][FAQ\How do I use PyScripter with Portable (Movable) Python?]
+[How do I use PyScripter with Portable (Movable) Python?][#FAQ\How do I use PyScripter with Portable (Movable) Python?]
 
 ### Which Python versions are supported? ###
 
