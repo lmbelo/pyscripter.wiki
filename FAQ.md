@@ -4,6 +4,15 @@
 <br>[Which Python versions are supported?](#which-python-versions-are-supported)
 <br>[How can I debug Django applications?](#how-can-i-debug-django-applications)
 <br>[How do I use PyScripter with Portable (Movable) Python?](#how-do-i-use-pyscripter-with-portable-movable-python)
+<br>[How do I use PyScripter with an unregistered version of Python (e.g. WinPython)?](#how-do-i-use-pyscripter-with-an-unregistered-version-of-python-eg-winpython)
+<br>[When should I use the remote interpreter/debugger](#when-should-i-use-the-remote-interpreterdebugger)
+<br>[How do I use the remote interpreter/debugger?](#how-do-i-use-the-remote-interpreterdebugger)
+<br>[How do I use Matplotlib with PyScripter?](#how-do-i-use-matplotlib-with-pyscripter)
+<br>[How do I use PyScripter with TortoiseHg installed?](#how-do-i-use-pyscripter-with-tortoisehg-installed)
+<br>[How do I use PyScripter in Ubuntu?](#how-do-i-use-pyscripter-in-ubuntu)
+<br>[How do I have autocompletion with PyQt4 or PyGtk?](#how-do-i-have-autocompletion-with-pyqt4-or-pygtk)
+<br>[Why am I getting UnicodeEncodeError/UnicodeDecodeError?](#why-am-i-getting-unicodeencodeerrorunicodedecodeerror)
+
 
 ### Which Python versions are supported? ###
 
