@@ -1,8 +1,9 @@
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=SX9B6G2GF5K4U)
 
 # Frequently Asked Questions
-<br>[How can I debug Django applications?](FAQ#how-can-i-debug-django-applications)
-<br>[How do I use PyScripter with Portable (Movable) Python?](FAQ#portable)
+<br>[Which Python versions are supported?](FAQ#which-python-versions-are-supported)
+<br>[How can I debug Django applications?](#how-can-i-debug-django-applications)
+<br>[How do I use PyScripter with Portable (Movable) Python?](FAQ#how-do-i-use pyscripter-with-portable-movable-python)
 
 ### Which Python versions are supported? ###
 
