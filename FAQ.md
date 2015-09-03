@@ -44,7 +44,7 @@ PyScripter --PYTHON25 --PYTHONDLLPATH "E:\PortablePython" %1 %2 %3 %4 %5
 
 d) Start PyScripter using the created batch file.
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### How do I use PyScripter with an unregistered version of Python (e.g. WinPython)? ###
 
@@ -63,7 +63,7 @@ SET WINPYVER=2.7.9.3
 PyScripter.exe --PYTHON27 --PYTHONDLLPATH "C:\WinPython\python-2.7.9.amd64" %1 %2 %3 %4 %5
 ```
 
-[Back to Top](frequently-asked-questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### When should I use the remote interpreter/debugger? ###
 
@@ -74,13 +74,13 @@ It also allows you to start afresh by reinitializing the Python engine.
 When you run GUI scripts such wxPython, Tkinter etc. it is necessary to use the remote Python engine and reinitialize the engine before each run.  This last step
 is done automatically by default.
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### How do I use the remote interpreter/debugger? ###
 
 See [Remote Python Engines](RemoteEngines.md)
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### How do I use Matplotlib with PyScripter? ###
 
@@ -211,7 +211,7 @@ demoplot()
    win32api.ShellExecute(0, "open", filename+'.png', None, "", 1) 
 ```
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 
 ### How do I use PyScripter with TortoiseHg installed? ###
@@ -242,7 +242,7 @@ The above create problems that can be resolved as follows:
 The incompatibility between PyScripter and the TortoiseHg Mercurial addon has finally been fixed with the release
 of TortoiseHg 0.8, which replaces the Python Windows shell extensions with C++ based ones.
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### How do I use PyScripter in Ubuntu? ###
 
@@ -285,11 +285,11 @@ Both configurations seem to work flawlessly with the internal and remote python 
 
 
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### Why am I getting UnicodeEncodeError/UnicodeDecodeError? ###
 
 Most likely you are using scripts with file names containing non-ascii characters.  Please see my [blog post](http://pyscripter.blogspot.com/2012/02/dreaded-unicode-encodedecode-errors.html)
 explaining the issue and providing advice for dealing with it.
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](FAQ#frequently-asked-questions)
