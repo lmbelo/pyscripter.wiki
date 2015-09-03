@@ -3,7 +3,7 @@
 ---
 
   * [Overview](PyScripter.md)<br>
-<ul><li><a href='Features.md'>Features</a><br>
+<ul><li><a href='Features'>Features</a><br>
 </li><li><a href='Screenshots.md'>Screen shots</a><br>
 </li><li><a href='History.md'>History</a><br>
 </li><li><a href='FAQ.md'>FAQ</a>
