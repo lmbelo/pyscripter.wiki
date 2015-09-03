@@ -1,6 +1,6 @@
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=SX9B6G2GF5K4U)
 
-# Frequently Asked Questions #
+# Frequently Asked Questions
 
 [How do I use PyScripter with Portable (Movable) Python?][]
 
@@ -23,7 +23,7 @@ Here is how you can debug [Django](http://www.djangoproject.com/) applications w
 
 To stop debugging, right-click on the interpreter window and select "Reinitialize Interpreter", then go to the browser and reload the document.
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](#Frequently-Asked-Questions)
 
 ### How do I use PyScripter with Portable (Movable) Python? ###
 
