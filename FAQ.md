@@ -8,7 +8,7 @@
 
 PyScripter supports Python versions 2.4-2.7, 3.0-3.4.
 
-[Back to Top](#Frequently-Asked-Questions)
+[Back to Top](FAQ#frequently-asked-questions)
 
 ### How can I debug Django applications? ###
 
@@ -63,7 +63,7 @@ SET WINPYVER=2.7.9.3
 PyScripter.exe --PYTHON27 --PYTHONDLLPATH "C:\WinPython\python-2.7.9.amd64" %1 %2 %3 %4 %5
 ```
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](frequently-asked-questionss)
 
 ### When should I use the remote interpreter/debugger? ###
 
