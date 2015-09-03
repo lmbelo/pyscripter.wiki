@@ -8,7 +8,7 @@
 
 PyScripter supports Python versions 2.4-2.7, 3.0-3.4.
 
-[Back to Top](http://code.google.com/p/pyscripter/wiki/FAQ#Frequently_Asked_Questions)
+[Back to Top](#Frequently-Asked-Questions)
 
 ### How can I debug Django applications? ###
 
