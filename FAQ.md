@@ -25,7 +25,8 @@ To stop debugging, right-click on the interpreter window and select "Reinitializ
 
 [Back to Top](FAQ#frequently-asked-questions)
 
-### How do I use PyScripter with Portable (Movable) Python? ###<a name="Portable"></a>
+<a name="Portable"></a>
+### How do I use PyScripter with Portable (Movable) Python?
 
 You can very easily setup PyScripter so that it can work with unregistered versions of Python such as for example [Portable Python](http://www.portablepython.com/) and [Movable Python](http://www.voidspace.org.uk/python/movpy/) which are typically residing in a USB stick or a portable hard disk.
 
