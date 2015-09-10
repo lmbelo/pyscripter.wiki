@@ -1,1 +1,1 @@
-![screenshot1](images/screenshot7.png)
+![screenshot7](images/screenshot7.png)
