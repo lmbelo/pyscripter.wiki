@@ -1,5 +1,3 @@
-﻿&lt;wiki:gadget url="http://pyscripter.googlecode.com/svn/wiki/files/adsense3.xml" border="0" width="468" height="60" /&gt;
-
 ## Themes ##
 
 In version 1.9.9.7, PyScripter introduced an updated theme (skin) engine that allows the loading of external themes.  You can download additional themes (skins) from [this site](http://www.mytreedb.com/downloads/m-subcat/a-skins.html).  The downloaded skins contain files with the "skn" extension.  Place these skn files in the directory %APPDATA%\PyScripter\Skins and the external skins will be automatically available in PyScripter. (%APPDATA% is the directory pointed by the corresponding environment variable).
