@@ -1,5 +1,3 @@
-&lt;wiki:gadget url="http://pyscripter.googlecode.com/svn/wiki/files/adsense3.xml" border="0" width="468" height="60" /&gt;
-
 # Localization #
 
 PyScripter uses [gettext](http://www.gnu.org/software/gettext/) for creating localizing the user interface. The files that contains the strings be translated is located in the directory:
