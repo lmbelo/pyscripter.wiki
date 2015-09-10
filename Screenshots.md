@@ -1,6 +1,6 @@
 # Screen shots #
 
-| [![](images/screenshot-Thumb1.png)](Screenshot1)| [![](http://pyscripter.googlecode.com/svn/wiki/images/screenshot-Thumb2.png)](http://code.google.com/p/pyscripter/wiki/Screenshot2) |
+| [![](images/screenshot-Thumb1.png)](images/Screenshot1)| [![](images/screenshot-Thumb2.png)](images/Screenshot2) |
 |:-----------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------|
 | [![](http://pyscripter.googlecode.com/svn/wiki/images/screenshot-Thumb3.png)](http://code.google.com/p/pyscripter/wiki/Screenshot3)| [![](http://pyscripter.googlecode.com/svn/wiki/images/screenshot-Thumb4.png)](http://code.google.com/p/pyscripter/wiki/Screenshot4) |
 | [![](http://pyscripter.googlecode.com/svn/wiki/images/screenshot-Thumb5.png)](http://code.google.com/p/pyscripter/wiki/Screenshot5)| [![](http://pyscripter.googlecode.com/svn/wiki/images/screenshot-Thumb6.png)](http://code.google.com/p/pyscripter/wiki/Screenshot6) |
