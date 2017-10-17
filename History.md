@@ -1,5 +1,15 @@
 # History #
 
+### Version 3.0 (March 17, 2017) ###
+
+  * **New features:**
+    * Python 3.5, 3.6 and 3.7 support
+    * New Style Engine (VCL Styles) with high quality choices
+    * Visual Style Preview and selection (View, Select Style)
+    * Visual Source highligther theme selection (Editor Options, Select theme)
+    * German Translation added
+
+
 ### Version 2.6 (March 20, 2015) ###
 
   * **New features:**
