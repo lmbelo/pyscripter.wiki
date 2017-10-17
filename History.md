@@ -1,6 +1,6 @@
 # History #
 
-### Version 3.0 (March 17, 2017) ###
+### Version 3.0 (October 17, 2017) ###
 
   * **New features:**
     * Python 3.5, 3.6 and 3.7 support
