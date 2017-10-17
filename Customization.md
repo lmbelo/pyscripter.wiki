@@ -7,7 +7,7 @@ You can also create your own skins.  See [here](http://docwiki.embarcadero.com/R
 
 You can import and export shortcuts and syntax highlighting settings using the commands under Tools, Options, Import Export. This allows PyScripter users to share shortcuts and syntax highlighting settings. If you have customized these settings to match those of popular IDEs and editors such as Visual Studio and IDLE, you are encouraged to submit them to pyscripter@google.com. 
 
-Since version 3.0 Highlighting Coror themes are included in the distribution and located in the directory %APPDATA%\PyScripter\Highlighters.
+Since version 3.0 Highlighting Coror themes are included in the distribution and located in the directory %APPDATA%\PyScripter\Highlighters.  You can change the editor color scheme visually using the Editor Options dialog box.
 
 
 ### Shortcuts ###
