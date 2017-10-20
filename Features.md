@@ -17,7 +17,7 @@
     * Syntax highlighting of HTML, XML and CSS files
     * Split view file editing
     * Firefox-like search and replace
-    * [Side-by-side file editing](http://code.google.com/p/pyscripter/wiki/Screenshot10)
+    * [Side-by-side file editing](images/Screenshot10)
   * **Integrated Python Interpreter**
     * Code Completion
     * Call Tips
