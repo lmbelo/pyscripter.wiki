@@ -16,7 +16,7 @@
 
 ### Which Python versions are supported? ###
 
-PyScripter supports Python versions 2.4-2.7, 3.0-3.4.
+PyScripter supports Python versions 2.4-2.7, 3.0-3.7.
 
 [Back to Top](#frequently-asked-questions)
 
