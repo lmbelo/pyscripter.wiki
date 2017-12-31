@@ -1,5 +1,18 @@
 # History #
 
+### Version 3.1 (December 31, 2017) ###
+
+  * **New features:**
+    * Code folding
+    * Indentation lines
+    * New IDE option "Compact line numbers"
+    * pip tool added
+    * Internal Interpreter is hidden by default
+    * Kabyle language added
+  * **Issues addressed:**
+    * #16, #571, #685, #690, #718, #721, #765, #814, #836
+
+
 ### Version 3.0 (October 17, 2017) ###
 
   * **New features:**
