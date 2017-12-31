@@ -10,8 +10,14 @@
     * Internal Interpreter is hidden by default
     * Kabyle language added
   * **Issues addressed:**
-    * [#16](https://github.com/pyscripter/pyscripter/issues/16), [#571], #685, #690, #718, #721, #765, #814, #836
-
+    * [#16](https://github.com/pyscripter/pyscripter/issues/16), 
+      [#685](https://github.com/pyscripter/pyscripter/issues/685), 
+      [#690](https://github.com/pyscripter/pyscripter/issues/690), 
+      [#718](https://github.com/pyscripter/pyscripter/issues/718), 
+      [#721](https://github.com/pyscripter/pyscripter/issues/721), 
+      [#765](https://github.com/pyscripter/pyscripter/issues/765), 
+      [#814](https://github.com/pyscripter/pyscripter/issues/814), 
+      [#836](https://github.com/pyscripter/pyscripter/issues/836) 
 
 ### Version 3.0 (October 17, 2017) ###
 
@@ -21,7 +27,6 @@
     * Visual Style Preview and selection (View, Select Style)
     * Visual Source highlighter theme selection (Editor Options, Select theme)
     * German Translation added
-
 
 ### Version 2.6 (March 20, 2015) ###
 
