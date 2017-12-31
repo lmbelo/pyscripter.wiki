@@ -10,7 +10,7 @@
     * Internal Interpreter is hidden by default
     * Kabyle language added
   * **Issues addressed:**
-    * [#16](https://github.com/pyscripter/pyscripter/issues/16), #571, #685, #690, #718, #721, #765, #814, #836
+    * [#16](https://github.com/pyscripter/pyscripter/issues/16), [#571], #685, #690, #718, #721, #765, #814, #836
 
 
 ### Version 3.0 (October 17, 2017) ###
