@@ -10,7 +10,7 @@
     * Internal Interpreter is hidden by default
     * Kabyle language added
   * **Issues addressed:**
-    * [#16](), #571, #685, #690, #718, #721, #765, #814, #836
+    * Issue 16, #571, #685, #690, #718, #721, #765, #814, #836
 
 
 ### Version 3.0 (October 17, 2017) ###
