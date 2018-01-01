@@ -1,2 +1,1 @@
-Following the closure of Google Project Hosting downloads are now available at the [SourceForge PyScripter project](https://sourceforge.net/projects/pyscripter).
-[![Download PyScripter](https://sourceforge.net/sflogo.php?type=8&group_id=354667)](https://sourceforge.net/p/pyscripter/)
+Following the closure of Google Project Hosting downloads are now available at [![Download PyScripter](https://sourceforge.net/sflogo.php?type=8&group_id=354667)](https://sourceforge.net/p/pyscripter/)
