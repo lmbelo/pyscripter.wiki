@@ -1,1 +1,1 @@
-[screenshot12](images/CodeFolding.png)
+![Screenshot12](images/CodeFolding.png)
