@@ -3,6 +3,7 @@
   * **Syntax Highlighting Editor**
     * Unicode based
     * Full support for encoded Python source files
+    * Code folding
     * Brace Highlighting
     * Python source code utilities ((un)tabify, (un)comment, (un)indent, etc.)
     * Code completion and call tips
@@ -37,7 +38,7 @@
     * HTML Documentation (pydoc)
   * **File Explorer**
     * Easy configuration and browsing of the Python Path
-    * Integrated Version Control using Tortoise CVS or Tortoise SVN
+    * Integrated Version Control using Tortoise Git, Tortoise SVN or Tortoise CVS
   * **Project Manager**
     * Import existing directories
     * Multiple run configurations
