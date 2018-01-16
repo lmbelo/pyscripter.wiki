@@ -1,5 +1,16 @@
 # History #
 
+### Version 3.2 (January 16, 2018) ###
+
+  * **New features:**
+    * Dpi awareness ([#769](https://github.com/pyscripter/pyscripter/issues/769))
+  * **Issues addressed:**
+    * [#705](https://github.com/pyscripter/pyscripter/issues/705), 
+      [#711](https://github.com/pyscripter/pyscripter/issues/711), 
+      [#717](https://github.com/pyscripter/pyscripter/issues/717), 
+      [#748](https://github.com/pyscripter/pyscripter/issues/748), 
+
+
 ### Version 3.1 (December 31, 2017) ###
 
   * **New features:**
