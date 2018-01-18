@@ -8,7 +8,7 @@
     * [#705](https://github.com/pyscripter/pyscripter/issues/705), 
       [#711](https://github.com/pyscripter/pyscripter/issues/711), 
       [#717](https://github.com/pyscripter/pyscripter/issues/717), 
-      [#748](https://github.com/pyscripter/pyscripter/issues/748), 
+      [#748](https://github.com/pyscripter/pyscripter/issues/748)
 
 
 ### Version 3.1 (December 31, 2017) ###
