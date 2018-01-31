@@ -1,1 +1,1 @@
-![Screenshot12](images/CodeFolding.jpg)
+![Screenshot13](images/CodeCompletion.jpg)
