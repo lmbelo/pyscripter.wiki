@@ -1,5 +1,17 @@
 # History #
 
+### Version 3.3 (March 22, 2018) ###
+
+  * **New features:**
+    * Thread debugging ([#455](https://github.com/pyscripter/pyscripter/issues/455))
+    * Much faster python output redirection
+    * Form Layout and placement stored in PyScripter.local.ini
+  * **Issues addressed:**
+    * [#659](https://github.com/pyscripter/pyscripter/issues/659), 
+      [#827](https://github.com/pyscripter/pyscripter/issues/827), 
+      [#848](https://github.com/pyscripter/pyscripter/issues/848), 
+      [#849](https://github.com/pyscripter/pyscripter/issues/849)
+
 ### Version 3.2 (January 16, 2018) ###
 
   * **New features:**
@@ -9,7 +21,6 @@
       [#711](https://github.com/pyscripter/pyscripter/issues/711), 
       [#717](https://github.com/pyscripter/pyscripter/issues/717), 
       [#748](https://github.com/pyscripter/pyscripter/issues/748)
-
 
 ### Version 3.1 (December 31, 2017) ###
 
