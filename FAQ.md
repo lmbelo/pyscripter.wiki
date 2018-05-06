@@ -3,7 +3,6 @@
 # Frequently Asked Questions
 <br>[Which Python versions are supported?](#which-python-versions-are-supported)
 <br>[How can I debug Django applications?](#how-can-i-debug-django-applications)
-<br>[How do I use PyScripter with Portable (Movable) Python?](#how-do-i-use-pyscripter-with-portable-movable-python)
 <br>[How do I use PyScripter with an unregistered version of Python (e.g. WinPython)?](#how-do-i-use-pyscripter-with-an-unregistered-version-of-python-eg-winpython)
 <br>[When should I use the remote interpreter/debugger](#when-should-i-use-the-remote-interpreterdebugger)
 <br>[How do I use the remote interpreter/debugger?](#how-do-i-use-the-remote-interpreterdebugger)
@@ -35,33 +34,12 @@ To stop debugging, right-click on the interpreter window and select "Reinitializ
 
 [Back to Top](#frequently-asked-questions)
 
-<a name="Portable"></a>
-### How do I use PyScripter with Portable (Movable) Python?
-
-You can very easily setup PyScripter so that it can work with unregistered versions of Python such as for example [Portable Python](http://www.portablepython.com/) and [Movable Python](http://www.voidspace.org.uk/python/movpy/) which are typically residing in a USB stick or a portable hard disk.
-
-Steps:
-
-a) Download the zip-only distribution from the [PyScripter downloads page](https://sourceforge.net/projects/pyscripter/files/) and extract it to a directory of your choice in the portable drive.
-
-b)  From an existing PyScripter installation copy PyScripter.ini (this file is typically located in the %APPDATA%\PyScripter directory) to the same directory as the PyScripter.exe file..
-
-c) In the same directory create a batch or command file that will set the PYTHONHOME environment variable and start PyScripter with appropriate command-line options e.g.
-
-```
-SET PYTHONHOME=E:\PortablePython 
-PyScripter --PYTHON25 --PYTHONDLLPATH "E:\PortablePython" %1 %2 %3 %4 %5
-```
-
-d) Start PyScripter using the created batch file.
-
-[Back to Top](FAQ#frequently-asked-questions)
-
 ### How do I use PyScripter with an unregistered version of Python (e.g. WinPython)? ###
 
-See answer above
+PyScripter 3.4 introduced an easy setup of multiple python versions including virtual environments (both venv and virtualenv are supported).  You can also easily switch between python versions without exiting PyScripter.  See this [blog post](https://pyscripter.blogspot.gr/2018/05/new-feature-switching-python-versions.html) for details.
 
-For WinPython in particular the following command file works.  It assumes WinPython version is 2.7.9.amd64
+The following guidance can be used with earlier versions of PyScriper.
+For instance, to use WinPython  the following command file works.  It assumes WinPython version is 2.7.9.amd64
 and that it is located at C:\WinPython\python-2.7.9.amd64. Adjust this according to your WinPython version and installation directory.
 
 ```
@@ -282,14 +260,15 @@ Both configurations seem to work flawlessly with the internal and remote python 
 
   * PyQt4
     * Go to Tools, Options, IDE Options, Special packages and add PyQt4 to the list
-    * Tools, Edit Startup Scripts.  Add to the end of pyscripter\_init.pythe following:
-> > > `from PyQt4 import QtCore, QtGui`
+    * Tools, Edit Startup Scripts.  Add to the end of pyscripter\_init.py the following: 
+      `from PyQt4 import QtCore, QtGui`
     * Save and restart PyScripter, go to a new editor and type
-> > > `from PyQt4 import QtCore, QtGui`
-> > > `QtGui.`
+```
+from PyQt4 import QtCore, QtGui
+QtGui.
+```
 
-
-> and voila.  Code completion is available.  See [Support Group message](http://groups.google.com/group/pyscripter/msg/20afb8ec66d80bd5?hl=en) for explanations.
+and voila.  Code completion is available.  See [Support Group message](http://groups.google.com/group/pyscripter/msg/20afb8ec66d80bd5?hl=en) for explanations.
 
   * PyGtk
     * Similar to the above.  See [Support Group message](https://groups.google.com/d/msg/pyscripter/j6YY3VUiyTk/mY9jIZG_24UJ) for details.

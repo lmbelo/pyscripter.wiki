@@ -1,5 +1,22 @@
 # History #
 
+### Version 3.4 (May 5, 2018) ###
+
+  * **New features:**
+    * Switch Python Engines without exiting PyScripter
+    * Faster loading times
+    * Initial support for running Jupyter notebooks inside PyScripter
+    * Syntax highlighting for JSON files
+    * New IDE option "Style Main Window Border"
+    * Find in Files and ToDo folders can include parameters ([#828](https://github.com/pyscripter/pyscripter/issues/828))
+  * **Issues addressed:**
+    * [#627](https://github.com/pyscripter/pyscripter/issues/627), 
+      [#852](https://github.com/pyscripter/pyscripter/issues/852), 
+      [#858](https://github.com/pyscripter/pyscripter/issues/858), 
+      [#862](https://github.com/pyscripter/pyscripter/issues/862), 
+      [#868](https://github.com/pyscripter/pyscripter/issues/868), 
+      [#872](https://github.com/pyscripter/pyscripter/issues/872)
+
 ### Version 3.3 (March 22, 2018) ###
 
   * **New features:**
