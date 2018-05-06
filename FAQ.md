@@ -219,7 +219,7 @@ The above create problems that can be resolved as follows:
   * Solution 2
 > > If you really need to use Python 2.5 then create a command file with the following
 ```
-        regsvr32 /u "C:\Program Files\TortoiseHg\tortoisehg.dll" 
+  regsvr32 /u "C:\Program Files\TortoiseHg\tortoisehg.dll" 
 	PyScripter --PYTHON25 --PYTHONDLLPATH=c:\windows\system32
 	regsvr32 "C:\Program Files\TortoiseHg\tortoisehg.dll" 
 ```
@@ -261,14 +261,16 @@ Both configurations seem to work flawlessly with the internal and remote python 
   * PyQt4
     * Go to Tools, Options, IDE Options, Special packages and add PyQt4 to the list
     * Tools, Edit Startup Scripts.  Add to the end of pyscripter\_init.py the following: 
-      `from PyQt4 import QtCore, QtGui`
+      ```
+      from PyQt4 import QtCore, QtGui
+      ```
     * Save and restart PyScripter, go to a new editor and type
-```
-from PyQt4 import QtCore, QtGui
-QtGui.
-```
+      ```
+      from PyQt4 import QtCore, QtGui
+      QtGui.
+      ```
 
-and voila.  Code completion is available.  See [Support Group message](http://groups.google.com/group/pyscripter/msg/20afb8ec66d80bd5?hl=en) for explanations.
+      and voila.  Code completion is available.  See [Support Group message](http://groups.google.com/group/pyscripter/msg/20afb8ec66d80bd5?hl=en) for explanations.
 
   * PyGtk
     * Similar to the above.  See [Support Group message](https://groups.google.com/d/msg/pyscripter/j6YY3VUiyTk/mY9jIZG_24UJ) for details.
