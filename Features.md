@@ -31,6 +31,7 @@
     * Watches Window
     * Conditional breakpoints
     * Debugger hints
+    * Thread debugging
     * Post-mortem analysis
     * Can run or debug files without first saving them
   * **Editor Views**
