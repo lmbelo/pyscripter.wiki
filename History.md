@@ -1,5 +1,31 @@
 # History #
 
+### Version 3.4.2 (September 9, 2018) ###
+
+  * **New features:**
+    * New Edit Command Read Only ([#883](https://github.com/pyscripter/pyscripter/issues/883))
+    * Files opened by PyScripter from the Python directory during debugging are read only by default to prevent accidental changes.
+    * Close All to the Right Editor command added ([#886](https://github.com/pyscripter/pyscripter/issues/886))
+    * New editor parameter [$-CurLineNumber] ([#864](https://github.com/pyscripter/pyscripter/issues/864))
+    * New IDE Option "File Explorer background processing'. Set to false if you get File Explorer errors.
+    * Console output including multiprocessing is now shown in interpreter ([#891](https://github.com/pyscripter/pyscripter/issues/891))
+  * **Issues addressed:**
+    * [#645](https://github.com/pyscripter/pyscripter/issues/645), 
+      [#672](https://github.com/pyscripter/pyscripter/issues/672), 
+      [#722](https://github.com/pyscripter/pyscripter/issues/722), 
+      [#762](https://github.com/pyscripter/pyscripter/issues/762), 
+      [#793](https://github.com/pyscripter/pyscripter/issues/793), 
+      [#800](https://github.com/pyscripter/pyscripter/issues/800), 
+      [#869](https://github.com/pyscripter/pyscripter/issues/869), 
+      [#879](https://github.com/pyscripter/pyscripter/issues/879), 
+      [#889](https://github.com/pyscripter/pyscripter/issues/889), 
+      [#890](https://github.com/pyscripter/pyscripter/issues/890), 
+      [#893](https://github.com/pyscripter/pyscripter/issues/893), 
+      [#898](https://github.com/pyscripter/pyscripter/issues/898), 
+      [#868](https://github.com/pyscripter/pyscripter/issues/868), 
+      [#899](https://github.com/pyscripter/pyscripter/issues/899), 
+      [#906](https://github.com/pyscripter/pyscripter/issues/906)
+
 ### Version 3.4 (May 5, 2018) ###
 
   * **New features:**
