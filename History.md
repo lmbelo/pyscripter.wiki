@@ -1,5 +1,20 @@
 # History #
 
+### Version 3.5 (November 12, 2018) ###
+
+  * **New features:**
+    * [Open and work with remote files from Windows and Linux machines as if they were local](https://pyscripter.blogspot.com/2018/10/working-with-remote-files-preview-of.html).
+    * [Run and Debug scripts on remote Windows and Linux machines using SSH](https://pyscripter.blogspot.com/2018/10/new-feature-run-and-debug-files-on.html).
+    * Connection to python server with Windows named pipes. Avoids firewall issues. Requires the installation of pywin32 (pip install pywin32).
+    * IDE option to force the use of sockets for connection to the python server.  (default True).
+    * New Editor commands Copy Line Up/Down (Shift+Alt+Up/Down) and Move Line Up/Down (Alt + Up/Down) as in Visual Studio.
+    * PyScripter icons given a facelift by Salim Saddaquzzaman.
+    * Upgraded rpyc to 4.x.  As a result Python 2.5 is no longer supported.
+  * **Issues addressed:**
+    * [#501](https://github.com/pyscripter/pyscripter/issues/501), 
+      [#682](https://github.com/pyscripter/pyscripter/issues/682), 
+      [#907](https://github.com/pyscripter/pyscripter/issues/907) 
+
 ### Version 3.4.2 (September 9, 2018) ###
 
   * **New features:**
