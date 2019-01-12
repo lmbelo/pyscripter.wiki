@@ -5,13 +5,13 @@
   * **New features:**
     * Much faster Remote Engine using asynchronous Windows named pipes if pywin32 is available.
     * IDE option to force the use of sockets for connection to the Python server now defaults to False.
-    * Enhancements to the SSH Engine - now compatible with PuTTY.
-    * Execute system commands in the interpreter with !. Supports parameter substitution.
+    * Enhancements to the SSH Engine - now [compatible with PuTTY](https://pyscripter.blogspot.com/2019/01/ssh-engines-using-putty.html).
+    * [Execute system commands in the interpreter](https://pyscripter.blogspot.com/2019/01/system-commands-in-interpreter.html) with !. Supports parameter substitution.
     * Clickable status panels with Python version and engine type.
     * Text drag & drop between PyScripter and other applications [#554](https://github.com/pyscripter/pyscripter/issues/554)
     * Triple-click selects line and Quadraple-click selects all
     * Double-click drag selects whole words - triple-click drag selects whole lines
-    * Consistent syntax color themes accross supported languages [#855](https://github.com/pyscripter/pyscripter/issues/855)
+    * [Consistent syntax color themes](https://pyscripter.blogspot.com/2019/01/improved-consistent-syntax-highlighting.html) accross supported languages [#855](https://github.com/pyscripter/pyscripter/issues/855)
     * New IDE option "Trim trailing spaces when saving files" [#667](https://github.com/pyscripter/pyscripter/issues/667)(#667)
     * New IDE Option 'Step into open files only'.  Defaults to False. [#510](https://github.com/pyscripter/pyscripter/issues/510)
   * **Issues addressed:**
