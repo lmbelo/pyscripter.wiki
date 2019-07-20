@@ -1,5 +1,20 @@
 # History #
 
+### Version 3.6.1 (July 20, 2019) ###
+
+  * **New features:**
+    * Python 3.8 support.  Dropped support for Python 3.0 and 3.1.
+    * Compatibility with conda distributions
+    *JSON and YAML file templates added
+    * Three new styles added (Windows10BlackPearl, Windows10BlueWhale, Windows10ClearDay)
+    * Translation improvements
+    * "Always Use Sockets" IDE option is True by default ([#938](https://github.com/pyscripter/pyscripter/issues/938))
+  * **Issues addressed:**
+    * [#311](https://github.com/pyscripter/pyscripter/issues/311), 
+      [#941](https://github.com/pyscripter/pyscripter/issues/941), 
+      [#955](https://github.com/pyscripter/pyscripter/issues/955) 
+
+
 ### Version 3.6 (January 12, 2019) ###
 
   * **New features:**
