@@ -1,5 +1,22 @@
 # History #
 
+### Version 3.6.2 (November 29, 2019) ###
+
+  * **New features:**
+    * Improved compatibility with venv virtual environments
+    * Restore code folding state when you start PyScripter ([#973](https://github.com/pyscripter/pyscripter/issues/973))
+    * Syntax for adding and removing parameters ([#971](https://github.com/pyscripter/pyscripter/issues/971)). $[proc=?Question] adds parameter proc and $[proc=] removes it
+    * Improved DPI scaling
+    * Highlighters and styles are now installed under ProgramData to better support multiple users on the same computer
+  * **Issues addressed:**
+    * [#948](https://github.com/pyscripter/pyscripter/issues/948), 
+      [#962](https://github.com/pyscripter/pyscripter/issues/962), 
+      [#966](https://github.com/pyscripter/pyscripter/issues/966), 
+      [#967](https://github.com/pyscripter/pyscripter/issues/967), 
+      [#968](https://github.com/pyscripter/pyscripter/issues/968), 
+      [#972](https://github.com/pyscripter/pyscripter/issues/972)
+
+
 ### Version 3.6.1 (July 20, 2019) ###
 
   * **New features:**
