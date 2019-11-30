@@ -8,6 +8,7 @@
     * Syntax for adding and removing parameters ([#971](https://github.com/pyscripter/pyscripter/issues/971)). $[proc=?Question] adds parameter proc and $[proc=] removes it
     * Improved DPI scaling
     * Highlighters and styles are now installed under ProgramData to better support multiple users on the same computer
+    * Two new styles added (Calypso and Stellar)
   * **Issues addressed:**
     * [#948](https://github.com/pyscripter/pyscripter/issues/948), 
       [#962](https://github.com/pyscripter/pyscripter/issues/962), 
