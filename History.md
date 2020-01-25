@@ -1,5 +1,13 @@
 # History #
 
+### Version 3.6.1 (January 25, 2020) ###
+
+  * **Issues addressed:**
+    * [#983](https://github.com/pyscripter/pyscripter/issues/983), 
+      [#985](https://github.com/pyscripter/pyscripter/issues/985)
+
+
+
 ### Version 3.6.2 (November 29, 2019) ###
 
   * **New features:**
