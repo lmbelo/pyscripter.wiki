@@ -2,6 +2,8 @@
 
 ### Version 3.6.1 (January 25, 2020) ###
 
+  * **New features:**
+    * The status panel with text position info can now be clicked to show the "Go to line" dialog.
   * **Issues addressed:**
     * [#983](https://github.com/pyscripter/pyscripter/issues/983), 
       [#985](https://github.com/pyscripter/pyscripter/issues/985)
