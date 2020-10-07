@@ -1,9 +1,23 @@
 # History #
 
-### Version 3.6.1 (January 25, 2020) ###
+### Version 3.6.4 (October 6, 2020) ###
 
   * **New features:**
-    * The status panel with text position info can now be clicked to show the "Go to line" dialog.
+    * Added support for Python 3.9 (and removed support for Python 2.6).
+    * Added support for virtualenv v20+.  Dropped support for earlier versions.
+    * Added support for font ligatures
+  * **Issues addressed:**
+    * [#998](https://github.com/pyscripter/pyscripter/issues/998), 
+      [#1001](https://github.com/pyscripter/pyscripter/issues/1001)
+      [#1003](https://github.com/pyscripter/pyscripter/issues/1003)
+      [#1008](https://github.com/pyscripter/pyscripter/issues/1008)
+      [#1009](https://github.com/pyscripter/pyscripter/issues/1009)
+
+
+### Version 3.6.3 (January 25, 2020) ###
+
+  * **New features:**
+    * The status panel with text position info can now be clicked to show the "Go to line" dialog
   * **Issues addressed:**
     * [#983](https://github.com/pyscripter/pyscripter/issues/983), 
       [#985](https://github.com/pyscripter/pyscripter/issues/985)
