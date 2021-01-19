@@ -7,8 +7,8 @@ The files that contain the strings to be translated are located in the directory
 C:\Program Files\PyScripter\locale
 assuming that PyScripter is located at C:\Program Files\PyScripter\.
 There are two files of interest to translators in that directory:
-  * default.po
-  * languages.po
+  * default.pot
+  * languages.pot
 
 The first contains the strings of PyScripter and the second the localized names of different languages.
 To create a translation for a new language:
@@ -22,7 +22,7 @@ To create a translation for a new language:
 **Tip:** Use the translation memory of Poedit to speed up the translation process.
 
 ## Get involved in the regular translation process ##
-In January 2018 we decided to use [transifex.com](transifex.com) the web based translation platform as our preferred way to work on translations. So if you want to help us, please head over to [PyScripter at Transifex](https://www.transifex.com/luebbe/pyscripter/dashboard/), register an account and join one of our language teams.
+In January 2018 we decided to use [transifex.com](transifex.com) the web based translation platform as our preferred way to work on translations. So if you want to help us, please head over to [PyScripter at Transifex](https://www.transifex.com/pyscripter/pyscripter/dashboard/), register an account and join one of our language teams.
 
 You can also request a new language for PyScripter via Transifex, but please do this only if you are ready to complete it and maintain it for a while. A 5% finished translation is of no use to anybody.
 
