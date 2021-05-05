@@ -1,5 +1,30 @@
 # History #
 
+### Version 4.0.0 (May 5, 2021) ###
+
+  * **New features:**
+    * Major redesign of the User Interface - Material icons and new logo
+    * Re-architecture the interaction with python, code-completion etc. It should 
+      result in a more responsive user experience without delays and freezes.
+    * Added support for Python 3.10
+    * Removed support for Python 2.7, 3.2
+    * Installer and executable are now code-signed
+    * Persian translation added
+    * New IDE option "Restore open project"
+    * New File Explorer command "Select Directory..." ([#1034](https://github.com/pyscripter/pyscripter/issues/1034))
+  * **Issues addressed:**
+    * [#824](https://github.com/pyscripter/pyscripter/issues/824), 
+      [#990](https://github.com/pyscripter/pyscripter/issues/990)
+      [#1031](https://github.com/pyscripter/pyscripter/issues/1031)
+      [#1035](https://github.com/pyscripter/pyscripter/issues/1035)
+      [#1038](https://github.com/pyscripter/pyscripter/issues/1038)
+      [#1039](https://github.com/pyscripter/pyscripter/issues/1039)
+      [#1040](https://github.com/pyscripter/pyscripter/issues/1040)
+      [#1105](https://github.com/pyscripter/pyscripter/issues/1105)
+      [#1109](https://github.com/pyscripter/pyscripter/issues/1109)
+      [#1111](https://github.com/pyscripter/pyscripter/issues/1111)
+
+
 ### Version 3.6.4 (October 6, 2020) ###
 
   * **New features:**
