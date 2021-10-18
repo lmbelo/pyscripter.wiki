@@ -1,5 +1,30 @@
 # History #
 
+### Version 4.1.0 (October 15, 2021) ###
+
+  * **New features:**
+    * Implementation of the Language Server Protocol
+    * Python language support provided by the Jedi language server
+    * Two new styles added Windows11_Light and Windows11_Dark
+    * Removed support for Python 2.7, 3.2
+    * Copy and paste code as html to Powerpoint and other applications
+    * Removed support for python 3.3-3.5
+    * Read only indicator on tabs
+    * Added traditional Chinese translation
+  * **Issues addressed:**
+    * [#939](https://github.com/pyscripter/pyscripter/issues/939), 
+      [#951](https://github.com/pyscripter/pyscripter/issues/951)
+      [#1116](https://github.com/pyscripter/pyscripter/issues/1116)
+      [#1118](https://github.com/pyscripter/pyscripter/issues/1118)
+      [#1119](https://github.com/pyscripter/pyscripter/issues/1119)
+      [#1122](https://github.com/pyscripter/pyscripter/issues/1122)
+      [#1123](https://github.com/pyscripter/pyscripter/issues/1123)
+      [#1125](https://github.com/pyscripter/pyscripter/issues/1125)
+      [#1129](https://github.com/pyscripter/pyscripter/issues/1129)
+      [#1133](https://github.com/pyscripter/pyscripter/issues/1133)
+      [#1136](https://github.com/pyscripter/pyscripter/issues/1136)
+
+
 ### Version 4.0.0 (May 5, 2021) ###
 
   * **New features:**
