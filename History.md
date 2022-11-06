@@ -1,5 +1,23 @@
 # History #
 
+### Version 4.2.0 (November 5, 2022) ###
+
+  * **New features:**
+    * Python 3.11 support added - Support for python 3.6 removed
+    * [Spell checking](https://pyscripter.blogspot.com/2022/10/feature-preview-spell-checking.html) of comments and strings [#84](https://github.com/pyscripter/pyscripter/issues/84)
+    * [Track changes bar](https://pyscripter.blogspot.com/2022/10/new-feature-track-changes-bar.html) as in Visual Studio
+    * Editor [Unicode handling improvements](https://pyscripter.blogspot.com/2022/10/feature-preview-better-unicode-handling.html) (emojis, bi-directional text, etc.)
+    * Editor [selection options](https://pyscripter.blogspot.com/2022/10/new-feature-preview-selection-color.html) (alpha blending, fill whole lines)
+    * Portuguese translations (pt_PT, pt_BR) added
+  * **Issues addressed:**
+    * [#1140](https://github.com/pyscripter/pyscripter/issues/1140), 
+      [#1146](https://github.com/pyscripter/pyscripter/issues/1146),
+      [#1149](https://github.com/pyscripter/pyscripter/issues/1149),
+      [#1151](https://github.com/pyscripter/pyscripter/issues/1151),
+      [#1163](https://github.com/pyscripter/pyscripter/issues/1163),
+      [#1165](https://github.com/pyscripter/pyscripter/issues/1165)
+
+
 ### Version 4.1.0 (October 15, 2021) ###
 
   * **New features:**
@@ -13,15 +31,15 @@
     * Added traditional Chinese translation
   * **Issues addressed:**
     * [#939](https://github.com/pyscripter/pyscripter/issues/939), 
-      [#951](https://github.com/pyscripter/pyscripter/issues/951)
-      [#1116](https://github.com/pyscripter/pyscripter/issues/1116)
-      [#1118](https://github.com/pyscripter/pyscripter/issues/1118)
-      [#1119](https://github.com/pyscripter/pyscripter/issues/1119)
-      [#1122](https://github.com/pyscripter/pyscripter/issues/1122)
-      [#1123](https://github.com/pyscripter/pyscripter/issues/1123)
-      [#1125](https://github.com/pyscripter/pyscripter/issues/1125)
-      [#1129](https://github.com/pyscripter/pyscripter/issues/1129)
-      [#1133](https://github.com/pyscripter/pyscripter/issues/1133)
+      [#951](https://github.com/pyscripter/pyscripter/issues/951),
+      [#1116](https://github.com/pyscripter/pyscripter/issues/1116),
+      [#1118](https://github.com/pyscripter/pyscripter/issues/1118),
+      [#1119](https://github.com/pyscripter/pyscripter/issues/1119),
+      [#1122](https://github.com/pyscripter/pyscripter/issues/1122),
+      [#1123](https://github.com/pyscripter/pyscripter/issues/1123),
+      [#1125](https://github.com/pyscripter/pyscripter/issues/1125),
+      [#1129](https://github.com/pyscripter/pyscripter/issues/1129),
+      [#1133](https://github.com/pyscripter/pyscripter/issues/1133),
       [#1136](https://github.com/pyscripter/pyscripter/issues/1136)
 
 
@@ -39,14 +57,14 @@
     * New File Explorer command "Select Directory..." ([#1034](https://github.com/pyscripter/pyscripter/issues/1034))
   * **Issues addressed:**
     * [#824](https://github.com/pyscripter/pyscripter/issues/824), 
-      [#990](https://github.com/pyscripter/pyscripter/issues/990)
-      [#1031](https://github.com/pyscripter/pyscripter/issues/1031)
-      [#1035](https://github.com/pyscripter/pyscripter/issues/1035)
-      [#1038](https://github.com/pyscripter/pyscripter/issues/1038)
-      [#1039](https://github.com/pyscripter/pyscripter/issues/1039)
-      [#1040](https://github.com/pyscripter/pyscripter/issues/1040)
-      [#1105](https://github.com/pyscripter/pyscripter/issues/1105)
-      [#1109](https://github.com/pyscripter/pyscripter/issues/1109)
+      [#990](https://github.com/pyscripter/pyscripter/issues/990),
+      [#1031](https://github.com/pyscripter/pyscripter/issues/1031),
+      [#1035](https://github.com/pyscripter/pyscripter/issues/1035),
+      [#1038](https://github.com/pyscripter/pyscripter/issues/1038),
+      [#1039](https://github.com/pyscripter/pyscripter/issues/1039),
+      [#1040](https://github.com/pyscripter/pyscripter/issues/1040),
+      [#1105](https://github.com/pyscripter/pyscripter/issues/1105),
+      [#1109](https://github.com/pyscripter/pyscripter/issues/1109),
       [#1111](https://github.com/pyscripter/pyscripter/issues/1111)
 
 
@@ -58,9 +76,9 @@
     * Added support for font ligatures
   * **Issues addressed:**
     * [#998](https://github.com/pyscripter/pyscripter/issues/998), 
-      [#1001](https://github.com/pyscripter/pyscripter/issues/1001)
-      [#1003](https://github.com/pyscripter/pyscripter/issues/1003)
-      [#1008](https://github.com/pyscripter/pyscripter/issues/1008)
+      [#1001](https://github.com/pyscripter/pyscripter/issues/1001),
+      [#1003](https://github.com/pyscripter/pyscripter/issues/1003),
+      [#1008](https://github.com/pyscripter/pyscripter/issues/1008),
       [#1009](https://github.com/pyscripter/pyscripter/issues/1009)
 
 
