@@ -1,5 +1,26 @@
 # History #
 
+### Version 4.2.2 (December 10, 2022) ###
+
+  * **New features:**
+    * Internet Explorer replaced with the Edge browser
+    * Added Format Selection external tool using the "[black](https://github.com/psf/black)" module
+    * New IDE option 'Automatic Restart' ([#1188](https://github.com/pyscripter/pyscripter/issues/1188))
+    * Recovery of unsaved files on system shutdown or application crash
+    * New IDE command "Zoom Reset" Atl+Num 0 ([#650](https://github.com/pyscripter/pyscripter/issues/650))
+    * Two new styles added: Windows 11 Polar Dark and Windows 11 Polar Light
+  * **Issues addressed:**
+    * [#1152](https://github.com/pyscripter/pyscripter/issues/1152),
+      [#1155](https://github.com/pyscripter/pyscripter/issues/1155),
+      [#1157](https://github.com/pyscripter/pyscripter/issues/1157),
+      [#1181](https://github.com/pyscripter/pyscripter/issues/1181),
+      [#1182](https://github.com/pyscripter/pyscripter/issues/1182),
+      [#1183](https://github.com/pyscripter/pyscripter/issues/1183),
+      [#1185](https://github.com/pyscripter/pyscripter/issues/1185)
+      [#1186](https://github.com/pyscripter/pyscripter/issues/1186),
+      [#1187](https://github.com/pyscripter/pyscripter/issues/1187),
+      [#1189](https://github.com/pyscripter/pyscripter/issues/1189)
+
 ### Version 4.2.0 (November 5, 2022) ###
 
   * **New features:**
@@ -10,7 +31,7 @@
     * Editor [selection options](https://pyscripter.blogspot.com/2022/10/new-feature-preview-selection-color.html) (alpha blending, fill whole lines)
     * Portuguese translations (pt_PT, pt_BR) added
   * **Issues addressed:**
-    * [#1140](https://github.com/pyscripter/pyscripter/issues/1140), 
+    * [#1140](https://github.com/pyscripter/pyscripter/issues/1140),
       [#1146](https://github.com/pyscripter/pyscripter/issues/1146),
       [#1149](https://github.com/pyscripter/pyscripter/issues/1149),
       [#1151](https://github.com/pyscripter/pyscripter/issues/1151),
@@ -30,7 +51,7 @@
     * Read only indicator on tabs
     * Added traditional Chinese translation
   * **Issues addressed:**
-    * [#939](https://github.com/pyscripter/pyscripter/issues/939), 
+    * [#939](https://github.com/pyscripter/pyscripter/issues/939),
       [#951](https://github.com/pyscripter/pyscripter/issues/951),
       [#1116](https://github.com/pyscripter/pyscripter/issues/1116),
       [#1118](https://github.com/pyscripter/pyscripter/issues/1118),
@@ -47,7 +68,7 @@
 
   * **New features:**
     * Major redesign of the User Interface - Material icons and new logo
-    * Re-architecture the interaction with python, code-completion etc. It should 
+    * Re-architecture the interaction with python, code-completion etc. It should
       result in a more responsive user experience without delays and freezes.
     * Added support for Python 3.10
     * Removed support for Python 2.7, 3.2
@@ -56,7 +77,7 @@
     * New IDE option "Restore open project"
     * New File Explorer command "Select Directory..." ([#1034](https://github.com/pyscripter/pyscripter/issues/1034))
   * **Issues addressed:**
-    * [#824](https://github.com/pyscripter/pyscripter/issues/824), 
+    * [#824](https://github.com/pyscripter/pyscripter/issues/824),
       [#990](https://github.com/pyscripter/pyscripter/issues/990),
       [#1031](https://github.com/pyscripter/pyscripter/issues/1031),
       [#1035](https://github.com/pyscripter/pyscripter/issues/1035),
@@ -75,7 +96,7 @@
     * Added support for virtualenv v20+.  Dropped support for earlier versions.
     * Added support for font ligatures
   * **Issues addressed:**
-    * [#998](https://github.com/pyscripter/pyscripter/issues/998), 
+    * [#998](https://github.com/pyscripter/pyscripter/issues/998),
       [#1001](https://github.com/pyscripter/pyscripter/issues/1001),
       [#1003](https://github.com/pyscripter/pyscripter/issues/1003),
       [#1008](https://github.com/pyscripter/pyscripter/issues/1008),
@@ -87,7 +108,7 @@
   * **New features:**
     * The status panel with text position info can now be clicked to show the "Go to line" dialog
   * **Issues addressed:**
-    * [#983](https://github.com/pyscripter/pyscripter/issues/983), 
+    * [#983](https://github.com/pyscripter/pyscripter/issues/983),
       [#985](https://github.com/pyscripter/pyscripter/issues/985)
 
 
@@ -102,11 +123,11 @@
     * Highlighters and styles are now installed under ProgramData to better support multiple users on the same computer
     * Two new styles added (Calypso and Stellar)
   * **Issues addressed:**
-    * [#948](https://github.com/pyscripter/pyscripter/issues/948), 
-      [#962](https://github.com/pyscripter/pyscripter/issues/962), 
-      [#966](https://github.com/pyscripter/pyscripter/issues/966), 
-      [#967](https://github.com/pyscripter/pyscripter/issues/967), 
-      [#968](https://github.com/pyscripter/pyscripter/issues/968), 
+    * [#948](https://github.com/pyscripter/pyscripter/issues/948),
+      [#962](https://github.com/pyscripter/pyscripter/issues/962),
+      [#966](https://github.com/pyscripter/pyscripter/issues/966),
+      [#967](https://github.com/pyscripter/pyscripter/issues/967),
+      [#968](https://github.com/pyscripter/pyscripter/issues/968),
       [#972](https://github.com/pyscripter/pyscripter/issues/972)
 
 
@@ -120,9 +141,9 @@
     * Translation improvements
     * "Always Use Sockets" IDE option is True by default ([#938](https://github.com/pyscripter/pyscripter/issues/938))
   * **Issues addressed:**
-    * [#311](https://github.com/pyscripter/pyscripter/issues/311), 
-      [#941](https://github.com/pyscripter/pyscripter/issues/941), 
-      [#955](https://github.com/pyscripter/pyscripter/issues/955) 
+    * [#311](https://github.com/pyscripter/pyscripter/issues/311),
+      [#941](https://github.com/pyscripter/pyscripter/issues/941),
+      [#955](https://github.com/pyscripter/pyscripter/issues/955)
 
 
 ### Version 3.6 (January 12, 2019) ###
@@ -140,15 +161,15 @@
     * New IDE option "Trim trailing spaces when saving files" [#667](https://github.com/pyscripter/pyscripter/issues/667)(#667)
     * New IDE Option 'Step into open files only'.  Defaults to False. [#510](https://github.com/pyscripter/pyscripter/issues/510)
   * **Issues addressed:**
-    * [#624](https://github.com/pyscripter/pyscripter/issues/624), 
-      [#743](https://github.com/pyscripter/pyscripter/issues/743), 
-      [#857](https://github.com/pyscripter/pyscripter/issues/857) 
-      [#904](https://github.com/pyscripter/pyscripter/issues/904) 
-      [#922](https://github.com/pyscripter/pyscripter/issues/922) 
-      [#927](https://github.com/pyscripter/pyscripter/issues/927) 
-      [#928](https://github.com/pyscripter/pyscripter/issues/928) 
-      [#929](https://github.com/pyscripter/pyscripter/issues/929) 
-      [#936](https://github.com/pyscripter/pyscripter/issues/936) 
+    * [#624](https://github.com/pyscripter/pyscripter/issues/624),
+      [#743](https://github.com/pyscripter/pyscripter/issues/743),
+      [#857](https://github.com/pyscripter/pyscripter/issues/857)
+      [#904](https://github.com/pyscripter/pyscripter/issues/904)
+      [#922](https://github.com/pyscripter/pyscripter/issues/922)
+      [#927](https://github.com/pyscripter/pyscripter/issues/927)
+      [#928](https://github.com/pyscripter/pyscripter/issues/928)
+      [#929](https://github.com/pyscripter/pyscripter/issues/929)
+      [#936](https://github.com/pyscripter/pyscripter/issues/936)
 
 ### Version 3.5 (November 12, 2018) ###
 
@@ -161,9 +182,9 @@
     * PyScripter icons given a facelift by Salim Saddaquzzaman.
     * Upgraded rpyc to 4.x.  As a result Python 2.5 is no longer supported.
   * **Issues addressed:**
-    * [#501](https://github.com/pyscripter/pyscripter/issues/501), 
-      [#682](https://github.com/pyscripter/pyscripter/issues/682), 
-      [#907](https://github.com/pyscripter/pyscripter/issues/907) 
+    * [#501](https://github.com/pyscripter/pyscripter/issues/501),
+      [#682](https://github.com/pyscripter/pyscripter/issues/682),
+      [#907](https://github.com/pyscripter/pyscripter/issues/907)
 
 ### Version 3.4.2 (September 9, 2018) ###
 
@@ -175,20 +196,20 @@
     * New IDE Option "File Explorer background processing'. Set to false if you get File Explorer errors.
     * Console output including multiprocessing is now shown in interpreter ([#891](https://github.com/pyscripter/pyscripter/issues/891))
   * **Issues addressed:**
-    * [#645](https://github.com/pyscripter/pyscripter/issues/645), 
-      [#672](https://github.com/pyscripter/pyscripter/issues/672), 
-      [#722](https://github.com/pyscripter/pyscripter/issues/722), 
-      [#762](https://github.com/pyscripter/pyscripter/issues/762), 
-      [#793](https://github.com/pyscripter/pyscripter/issues/793), 
-      [#800](https://github.com/pyscripter/pyscripter/issues/800), 
-      [#869](https://github.com/pyscripter/pyscripter/issues/869), 
-      [#879](https://github.com/pyscripter/pyscripter/issues/879), 
-      [#889](https://github.com/pyscripter/pyscripter/issues/889), 
-      [#890](https://github.com/pyscripter/pyscripter/issues/890), 
-      [#893](https://github.com/pyscripter/pyscripter/issues/893), 
-      [#898](https://github.com/pyscripter/pyscripter/issues/898), 
-      [#868](https://github.com/pyscripter/pyscripter/issues/868), 
-      [#899](https://github.com/pyscripter/pyscripter/issues/899), 
+    * [#645](https://github.com/pyscripter/pyscripter/issues/645),
+      [#672](https://github.com/pyscripter/pyscripter/issues/672),
+      [#722](https://github.com/pyscripter/pyscripter/issues/722),
+      [#762](https://github.com/pyscripter/pyscripter/issues/762),
+      [#793](https://github.com/pyscripter/pyscripter/issues/793),
+      [#800](https://github.com/pyscripter/pyscripter/issues/800),
+      [#869](https://github.com/pyscripter/pyscripter/issues/869),
+      [#879](https://github.com/pyscripter/pyscripter/issues/879),
+      [#889](https://github.com/pyscripter/pyscripter/issues/889),
+      [#890](https://github.com/pyscripter/pyscripter/issues/890),
+      [#893](https://github.com/pyscripter/pyscripter/issues/893),
+      [#898](https://github.com/pyscripter/pyscripter/issues/898),
+      [#868](https://github.com/pyscripter/pyscripter/issues/868),
+      [#899](https://github.com/pyscripter/pyscripter/issues/899),
       [#906](https://github.com/pyscripter/pyscripter/issues/906)
 
 ### Version 3.4 (May 5, 2018) ###
@@ -201,11 +222,11 @@
     * New IDE option "Style Main Window Border"
     * Find in Files and ToDo folders can include parameters ([#828](https://github.com/pyscripter/pyscripter/issues/828))
   * **Issues addressed:**
-    * [#627](https://github.com/pyscripter/pyscripter/issues/627), 
-      [#852](https://github.com/pyscripter/pyscripter/issues/852), 
-      [#858](https://github.com/pyscripter/pyscripter/issues/858), 
-      [#862](https://github.com/pyscripter/pyscripter/issues/862), 
-      [#868](https://github.com/pyscripter/pyscripter/issues/868), 
+    * [#627](https://github.com/pyscripter/pyscripter/issues/627),
+      [#852](https://github.com/pyscripter/pyscripter/issues/852),
+      [#858](https://github.com/pyscripter/pyscripter/issues/858),
+      [#862](https://github.com/pyscripter/pyscripter/issues/862),
+      [#868](https://github.com/pyscripter/pyscripter/issues/868),
       [#872](https://github.com/pyscripter/pyscripter/issues/872)
 
 ### Version 3.3 (March 22, 2018) ###
@@ -215,9 +236,9 @@
     * Much faster python output redirection
     * Form Layout and placement stored in PyScripter.local.ini
   * **Issues addressed:**
-    * [#659](https://github.com/pyscripter/pyscripter/issues/659), 
-      [#827](https://github.com/pyscripter/pyscripter/issues/827), 
-      [#848](https://github.com/pyscripter/pyscripter/issues/848), 
+    * [#659](https://github.com/pyscripter/pyscripter/issues/659),
+      [#827](https://github.com/pyscripter/pyscripter/issues/827),
+      [#848](https://github.com/pyscripter/pyscripter/issues/848),
       [#849](https://github.com/pyscripter/pyscripter/issues/849)
 
 ### Version 3.2 (January 16, 2018) ###
@@ -225,9 +246,9 @@
   * **New features:**
     * Dpi awareness ([#769](https://github.com/pyscripter/pyscripter/issues/769))
   * **Issues addressed:**
-    * [#705](https://github.com/pyscripter/pyscripter/issues/705), 
-      [#711](https://github.com/pyscripter/pyscripter/issues/711), 
-      [#717](https://github.com/pyscripter/pyscripter/issues/717), 
+    * [#705](https://github.com/pyscripter/pyscripter/issues/705),
+      [#711](https://github.com/pyscripter/pyscripter/issues/711),
+      [#717](https://github.com/pyscripter/pyscripter/issues/717),
       [#748](https://github.com/pyscripter/pyscripter/issues/748)
 
 ### Version 3.1 (December 31, 2017) ###
@@ -240,14 +261,14 @@
     * Internal Interpreter is hidden by default
     * Kabyle language added
   * **Issues addressed:**
-    * [#16](https://github.com/pyscripter/pyscripter/issues/16), 
-      [#685](https://github.com/pyscripter/pyscripter/issues/685), 
-      [#690](https://github.com/pyscripter/pyscripter/issues/690), 
-      [#718](https://github.com/pyscripter/pyscripter/issues/718), 
-      [#721](https://github.com/pyscripter/pyscripter/issues/721), 
-      [#765](https://github.com/pyscripter/pyscripter/issues/765), 
-      [#814](https://github.com/pyscripter/pyscripter/issues/814), 
-      [#836](https://github.com/pyscripter/pyscripter/issues/836) 
+    * [#16](https://github.com/pyscripter/pyscripter/issues/16),
+      [#685](https://github.com/pyscripter/pyscripter/issues/685),
+      [#690](https://github.com/pyscripter/pyscripter/issues/690),
+      [#718](https://github.com/pyscripter/pyscripter/issues/718),
+      [#721](https://github.com/pyscripter/pyscripter/issues/721),
+      [#765](https://github.com/pyscripter/pyscripter/issues/765),
+      [#814](https://github.com/pyscripter/pyscripter/issues/814),
+      [#836](https://github.com/pyscripter/pyscripter/issues/836)
 
 ### Version 3.0 (October 17, 2017) ###
 
