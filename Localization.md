@@ -22,7 +22,7 @@ To create a translation for a new language:
 **Tip:** Use the translation memory of Poedit to speed up the translation process.
 
 ## Get involved in the regular translation process ##
-In January 2018 we decided to use [transifex.com](transifex.com) the web based translation platform as our preferred way to work on translations. So if you want to help us, please head over to [PyScripter at Transifex](https://www.transifex.com/pyscripter/pyscripter/dashboard/), register an account and join one of our language teams.
+In January 2018 we decided to use [transifex.com](transifex.com) the web based translation platform as our preferred way to work on translations. So if you want to help us, please head over to [PyScripter at Transifex](https://app.transifex.com/pyscripter/pyscripter/dashboard/), register an account and join one of our language teams.
 
 You can also request a new language for PyScripter via Transifex, but please do this only if you are ready to complete it and maintain it for a while. A 5% finished translation is of no use to anybody.
 
