@@ -11,6 +11,7 @@
 <br>[How do I use PyScripter in Ubuntu?](#how-do-i-use-pyscripter-in-ubuntu)
 <br>[How do I have autocompletion with PyQt4 or PyGtk?](#how-do-i-have-autocompletion-with-pyqt4-or-pygtk)
 <br>[Why am I getting UnicodeEncodeError/UnicodeDecodeError?](#why-am-i-getting-unicodeencodeerrorunicodedecodeerror)
+<br>[How do I use PyScripter with QGIS?](#how-do-i-use-pyscripter-with-qgis)
 
 
 ### Which Python versions are supported? ###
@@ -276,12 +277,18 @@ Both configurations seem to work flawlessly with the internal and remote python 
     * Similar to the above.  See [Support Group message](https://groups.google.com/d/msg/pyscripter/j6YY3VUiyTk/mY9jIZG_24UJ) for details.
 
 
-
 [Back to Top](FAQ#frequently-asked-questions)
 
 ### Why am I getting UnicodeEncodeError/UnicodeDecodeError? ###
 
-Most likely you are using scripts with file names containing non-ascii characters.  Please see my [blog post](http://pyscripter.blogspot.com/2012/02/dreaded-unicode-encodedecode-errors.html)
+Most likely you are using scripts with file names containing non-ascii characters.  Please see the [blog post](http://pyscripter.blogspot.com/2012/02/dreaded-unicode-encodedecode-errors.html)
 explaining the issue and providing advice for dealing with it.
+
+[Back to Top](FAQ#frequently-asked-questions)
+
+### How do I use PyScripter with QGIS? ###
+
+Please see the [blog post](http://pyscripter.blogspot.com/2023/06/using-pyscripter-with-qgis.html).
+
 
 [Back to Top](FAQ#frequently-asked-questions)
