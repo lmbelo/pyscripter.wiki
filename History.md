@@ -1,9 +1,10 @@
 # History #
 
-### Version 4.3.0 (October 13, 2023) ###
+### Version 4.3.2 (October 29, 2023) ###
 
   * **New features:**
     * Python 3.12 support
+    * [Variable Inspectors](https://pyscripter.blogspot.com/2023/10/feature-preview-debug-inspectors.html) ([#1219](https://github.com/pyscripter/pyscripter/issues/1219))
     * Improved multi-monitor support (per monitor DPI awareness)
     * Customizable user interface content font size ([#1209](https://github.com/pyscripter/pyscripter/issues/1209))
     * Screen reader support in the editor
@@ -18,7 +19,10 @@
       [#1210](https://github.com/pyscripter/pyscripter/issues/1210),
       [#1212](https://github.com/pyscripter/pyscripter/issues/1212),
       [#1214](https://github.com/pyscripter/pyscripter/issues/1214),
-      [#1221](https://github.com/pyscripter/pyscripter/issues/1221)
+      [#1221](https://github.com/pyscripter/pyscripter/issues/1221),
+      [#1227](https://github.com/pyscripter/pyscripter/issues/1227),
+      [#1268](https://github.com/pyscripter/pyscripter/issues/1268),
+      [#1269](https://github.com/pyscripter/pyscripter/issues/1269)
 
 ### Version 4.2.2 (December 10, 2022) ###
 
