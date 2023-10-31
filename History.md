@@ -1,6 +1,6 @@
 # History #
 
-### Version 4.3.2 (October 29, 2023) ###
+### Version 4.3.3 (October 31, 2023) ###
 
   * **New features:**
     * Python 3.12 support
