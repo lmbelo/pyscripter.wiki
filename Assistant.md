@@ -35,7 +35,7 @@ Assistant settings are automatically saved when PyScripter exits and restored wh
 PyScripter starts, in a Json file named "Assistant Settings.json" in the same directory 
 as PyScripter.ini.
 
-The settings are similar to the [Chat Settings](ChatWindow.md#chat-settings) with the following
+The settings are similar to the [Chat Settings](ChatWindow#chat-settings) with the following
 differences:
 
 *Endpoint*\
