@@ -49,6 +49,10 @@
   * **External Tools** (External run and capture output)
     * Integration with Python tools such as PyLint, TabNanny, Profile etc.
     * Powerful parameter functionality for customized external tool integration
+  * **Built-in integration with LLM models**
+    * [Assistant](Assistant) functionality in the editor (Suggest, Find Bugs, Optimize, etc.)
+    * [Chat window](ChatWindow) for interacting with LLM.
+    * Both [Openai](https://openai.com/) and local LLM models supported
   * **Other Features**
     * Code Explorer
     * Access to Python manuals through the Help menu

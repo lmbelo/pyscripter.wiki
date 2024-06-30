@@ -1,9 +1,9 @@
 # PyScripter Overview #
 
 PyScripter originally started as a lightweight IDE designed to to serve the purpose of providing a strong scripting solution for
-[Delphi](http://www.codegear.com/products/delphi) applications, complementing the excellent
-[Python for Delphi (P4D) components](http://python4delphi.googlecode.com/).  However, and with the encouragement of the P4D creator Morgan Martinez
-and a few early users, it has now evolved into a full-featured stand- alone Python IDE.  It is built in Delphi using P4D and the [SynEdit](http://synedit.sf.net) component
+[Delphi](https://www.embarcadero.com/products/Delphi) applications, complementing the excellent
+[Python for Delphi (P4D) components](https://github.com/pyscripter/python4delphi).  However, and with the encouragement of the P4D creator Morgan Martinez
+and many early users, it has now evolved into a full-featured stand- alone Python IDE.  It is built in Delphi using P4D and the [SynEdit](https://github.com/pyscripter/SynEdit) component
 but is extensible using Python scripts.  Currently, it is only available for Microsoft Windows operating systems and  features a modern user-interface.
 Being built in a compiled language is rather snappier than some of the other IDEs   and provides an extensive blend of features that make it a productive
 Python development environment.
@@ -16,4 +16,5 @@ not to mention IDLE which is included in the standard Python distribution.  So i
 is for the fun of it!  The long answer relates to the ambition to create a Python IDE that is competitive with commercial Windows-based IDEs available for other languages.
 
 ## Donations ##
+
 If you find PyScripter useful and make regular use, please consider making a donation. This will support further development of this project.
