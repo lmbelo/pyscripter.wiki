@@ -62,11 +62,11 @@ The model you want to use.
   **GPT-3.5 Turbo** is good for coding tasks.  **GPT-4o model** is newer, ten times more expensive, but possibly better.
 - Ollama
   You have a wide choice of good models. See the 
-  [instructions](LLM_Prerequisites.md#install-ollama-models) for chosing and installing 
+  [instructions](LLM_Prerequisites#install-ollama-models) for chosing and installing 
   Ollama models
 
 *API key*\
-Enter your OpenAI [API key](LLM_Prerequisites.md#openai). Leave blank for Ollama models.
+Enter your OpenAI [API key](LLM_Prerequisites#openai). Leave blank for Ollama models.
 
 *Timeout*\
 How long you are prepared to wait for a response in seconds.
