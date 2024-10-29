@@ -7,4 +7,4 @@
 | [![](images/screenshot-Thumb7.png)](Screenshot7)| [![](images/screenshot-Thumb8.png)](Screenshot8) |
 | [![](images/screenshot-Thumb9.png)](Screenshot9)| [![](images/screenshot-Thumb10.png)](Screenshot10) |
 | [![](images/screenshot-Thumb11.png)](Screenshot11)|[![](images/CodeFolding-Thumb.jpg)](Screenshot12)|
-| [![](images/CodeCompletion-Thumb.jpg)](Screenshot13)||
+| [![](images/CodeCompletion-Thumb.jpg)](Screenshot13)|[![](images/PyScripter_main_window-Thumb.png)](Screenshot14)|
