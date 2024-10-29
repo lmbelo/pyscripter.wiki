@@ -19,6 +19,9 @@
     * Split view file editing
     * Firefox-like search and replace
     * [Side-by-side file editing](Screenshot10)
+    * Work with remote files
+    * [Multi-caret and multi-selection editing](https://pyscripter.blogspot.com/2024/10/teaser-multi-caret-editing-is-coming-to.html)
+    * [Annotated scrollbars](https://pyscripter.blogspot.com/2024/10/)  
   * **Integrated Python Interpreter**
     * Code Completion
     * Call Tips
@@ -26,6 +29,7 @@
     * Execute scripts without saving them
   * **Integrated Python Debugging**
     * Remote Python Debugger
+    * [Thread debugging](https://pyscripter.blogspot.gr/2018/03/thread-debugging.html)
     * Call Stack
     * Variables Window
     * Watches Window
@@ -34,6 +38,10 @@
     * Thread debugging
     * Post-mortem analysis
     * Can run or debug files without first saving them
+  * **Built-in integration with LLM models**
+    * [Assistant](Assistant) functionality in the editor (Suggest, Find Bugs, Optimize, etc.)
+    * [Chat window](ChatWindow) for interacting with LLM.
+    * [Openai](https://openai.com/), [Gemini](https://gemini.google.com/) and local LLM models supported 
   * **Editor Views**
     * Disassembly
     * HTML Documentation (pydoc)
@@ -49,10 +57,6 @@
   * **External Tools** (External run and capture output)
     * Integration with Python tools such as PyLint, TabNanny, Profile etc.
     * Powerful parameter functionality for customized external tool integration
-  * **Built-in integration with LLM models**
-    * [Assistant](Assistant) functionality in the editor (Suggest, Find Bugs, Optimize, etc.)
-    * [Chat window](ChatWindow) for interacting with LLM.
-    * Both [Openai](https://openai.com/) and local LLM models supported
   * **Other Features**
     * Code Explorer
     * Access to Python manuals through the Help menu
