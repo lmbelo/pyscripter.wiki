@@ -1,6 +1,6 @@
 # History #
 
-### Version 5.1.0 (October 29, 2024) 
+### Version 5.1.2 (November 30, 2024) 
 
 * *New features:*
 	* [Multi-caret and multi-selection editing](https://pyscripter.blogspot.com/2024/10/teaser-multi-caret-editing-is-coming-to.html) ([#483](https://github.com/pyscripter/pyscripter/issues/483))
@@ -12,8 +12,11 @@
 * *Issues addressed:*
     * [#1307](https://github.com/pyscripter/pyscripter/issues/1307),
       [#1321](https://github.com/pyscripter/pyscripter/issues/1321),
-      [#1329](https://github.com/pyscripter/pyscripter/issues/1329)
-      [#1336](https://github.com/pyscripter/pyscripter/issues/1336)
+      [#1329](https://github.com/pyscripter/pyscripter/issues/1329),
+      [#1336](https://github.com/pyscripter/pyscripter/issues/1336),
+      [#1341](https://github.com/pyscripter/pyscripter/issues/1341),
+      [#1346](https://github.com/pyscripter/pyscripter/issues/1346),
+      [#1347](https://github.com/pyscripter/pyscripter/issues/1347)
 
 
 
