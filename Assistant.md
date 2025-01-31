@@ -56,7 +56,8 @@ The model you want to use. Currently the Assistant works only with the following
 - Ollama model:\
   Can use any model that supports FIM, such as:
   - **codellama:code** and its variants, e.g. **codellama:7b-code-q6_K** will work
-  - **deepseek-coder-v2** (recommended)
+  - **qwen2.5-coder** (recommended)
+  - **deepseek-coder-v2**
   - **codegemma:code** and its variants, e.g **codegemma:7b-code**
 
 Wider choice of Assistant models will be provided in the future.
