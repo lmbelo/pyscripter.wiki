@@ -1,5 +1,17 @@
 # History #
 
+### Version 5.2.3 (May 10, 2025)
+
+* *New features:*
+	* Turkish translation added
+
+* *Issues addressed:*
+    * [#1382](https://github.com/pyscripter/pyscripter/issues/1382),
+      [#1392](https://github.com/pyscripter/pyscripter/issues/1392),
+      [#1397](https://github.com/pyscripter/pyscripter/issues/1397),
+      [#1401](https://github.com/pyscripter/pyscripter/issues/1401)
+
+
 ### Version 5.2.2 (April 14, 2025)
 
 * *New features:*
