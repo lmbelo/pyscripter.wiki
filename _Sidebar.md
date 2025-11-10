@@ -3,6 +3,7 @@
 </li><li><a href='Screenshots'>Screen shots</a><br>
 </li><li><a href='History'>History</a><br>
 </li><li><a href='Downloads'>Downloads</a><br>
+</li><li><a href='Video Tutorials'>Videos</a><br>
 </li><li><a href='FAQ'>FAQ</a>
 </li><li><hr />
 </li><li><a href='LLM_Support'>LLM-Assisted Coding</a>

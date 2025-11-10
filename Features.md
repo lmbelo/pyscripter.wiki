@@ -41,24 +41,31 @@
   * **Built-in integration with LLM models**
     * [Assistant](Assistant) functionality in the editor (Suggest, Find Bugs, Optimize, etc.)
     * [Chat window](ChatWindow) for interacting with LLM.
-    * [Openai](https://openai.com/), [Gemini](https://gemini.google.com/) and local LLM models supported 
+    * [Openai](https://openai.com/), [Gemini](https://gemini.google.com/), [Grok](https://grok.com/), [Deepseek](https://www.deepseek.com/) and local LLM models supported 
   * **Editor Views**
     * Disassembly
     * HTML Documentation (pydoc)
+  * **Code Explorer**
   * **File Explorer**
     * Easy configuration and browsing of the Python Path
     * Integrated Version Control using Tortoise Git, Tortoise SVN or Tortoise CVS
   * **Project Manager**
     * Import existing directories
     * Multiple run configurations
-  * **Integrated Unit testing**
+  * **Integrated Unit Testing**
     * Automatic generation of tests
     * Unit testing GUI
+  * **[Refactoring support](https://pyscripter.blogspot.com/2025/10/feature-preview-refactoring.html)**
+    - Organize imports
+    - Rename
+    - Extract variable
+    - Extract function
+    - Inline 
+  * **[Code Diagnostics](https://pyscripter.blogspot.com/2025/10/feature-preview-code-checks-and-quick.html) with quick fixes**
   * **External Tools** (External run and capture output)
     * Integration with Python tools such as PyLint, TabNanny, Profile etc.
     * Powerful parameter functionality for customized external tool integration
   * **Other Features**
-    * Code Explorer
     * Access to Python manuals through the Help menu
     * To Do List
     * Find and Replace in Files
