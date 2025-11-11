@@ -1,5 +1,27 @@
 # History #
 
+### Version 5.3 (November 10, 2025)
+
+* *New features:*
+  * [Code diagnostics](https://pyscripter.blogspot.com/2025/10/feature-preview-code-checks-and-quick.html) using Ruff a very fast linter and language server
+  * File Check, with issues shown in the editor
+  * Fixable issues flagged in the gutter
+  * Quick Fix or Ignore fixable found issues
+  * Fix all command
+  * [Refactoring](https://pyscripter.blogspot.com/2025/10/feature-preview-refactoring.html) support: Organize Imports, rename, extract variable, extract function, inline
+  * Built-in code formatting (Edit, Source Code, Format)
+  * Added auto-refreshing project folders that mirror physical folders (*[#521](https://github.com/pyscripter/pyscripter/issues/521)*)
+  * Scrollbar annotation for highlighted search term
+
+* *Issues addressed:*
+    * [#1407](https://github.com/pyscripter/pyscripter/issues/1407),
+      [#1409](https://github.com/pyscripter/pyscripter/issues/1409),
+      [#1411](https://github.com/pyscripter/pyscripter/issues/1411),
+      [#1418](https://github.com/pyscripter/pyscripter/issues/1418),
+      [#1419](https://github.com/pyscripter/pyscripter/issues/1419),
+      [#1436](https://github.com/pyscripter/pyscripter/issues/1436),
+      [#1438](https://github.com/pyscripter/pyscripter/issues/1438)
+
 ### Version 5.2.3 (May 10, 2025)
 
 * *New features:*
