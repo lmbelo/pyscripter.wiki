@@ -1,5 +1,15 @@
 # History #
 
+### Version 5.3.1 (November 20, 2025)
+
+* *New features:*
+  * Korean translation added
+
+* *Issues addressed:*
+    * [#1444](https://github.com/pyscripter/pyscripter/issues/1444),
+      [#1448](https://github.com/pyscripter/pyscripter/issues/1448),
+      [#1484](https://github.com/pyscripter/pyscripter/issues/1484)
+
 ### Version 5.3 (November 10, 2025)
 
 * *New features:*
